@@ -1,8 +1,0 @@
-{
-  "name": "LaundryMate",
-  "description": "Sistem kasir laundry kiloan lengkap dengan peran Admin dan Kasir serta tampilan macOS Glass Design System.",
-  "requestFramePermissions": [],
-  "majorCapabilities": [
-    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
-  ]
-}
